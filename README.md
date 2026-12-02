@@ -6,16 +6,16 @@ Rain World using Python, with the goal of running pretained models inside the ga
 
 The project has 3 main parts:
 
-Generating Procedural levels:
+#Generating Procedural levels:
 
 Level generator functions are written in python. Drizzle does any level rendering when needed. Most trial levels aren't rendered since the model recieves level geometry instead.
 
-Training the model:
+#Training the model:
 
 Python and Pytorch handle training. After collecting a batch of gameplay trials,
 the training system uses the recorded experience to update the neural network's weights.
 
-Running the model/Gameplay:
+#Running the model/Gameplay:
 
 The neural network runs inside Rain World through a C# mod.
 The mod runs gameplay trials and calculates rewards,

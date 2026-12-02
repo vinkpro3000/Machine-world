@@ -41,11 +41,12 @@ This repository will document implementation progress, experiments, and any chan
 
 ## Dependencies
 
-- Rain world
-- Rain world API
-- Python and Pytorch for training
-- Drizzle for level rendering when needed
+- [Rain World](https://store.steampowered.com/app/312520/Rain_World/) — required to run the game integration.
+- [Rain World API](https://github.com/vinkpro3000/Rain-World-API) — communication between the game and Python.
+- [Python](https://www.python.org/) and [PyTorch](https://pytorch.org/) — training.
+- [Drizzle](https://github.com/PJB3005/Drizzle) — level rendering when needed.
 
-The game and its proprietary files are not included in this reopsitory.
+Rain World and its proprietary files are not included in this repository.
 
-Links to dependencies and setup instructions will be added as the project progresses.
+Installation instructions and required versions will be added as
+the implementation progresses.

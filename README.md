@@ -27,7 +27,7 @@ then makes the collected data available to Python through Rain World API.
 Early development. I starting with Rain World API(check out the repo!),
 a seperate smaller mod that provides communication between the game and the Python training system.
 
-A prototype was initially built using AI. This repo is a rebuild from scratch without AI intended to develop my understanding of both 
+A prototype was initially built using AI. This repo is a rebuild from scratch without AI generated assets/code intended to develop my understanding of both 
 Python, C#, and machine learning in general.
 
 the C# model runtime and public Steam Workshop release are PLANNED.
